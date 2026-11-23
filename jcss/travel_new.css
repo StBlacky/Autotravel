@@ -2336,6 +2336,9 @@ position: relative;
     padding: 0 6px;
     font-size: 18px;
     color: #888;
+    touch-action: none;
+    -webkit-user-select: none;
+    user-select: none;
 }
 .drag-handle:hover,
 .block-drag-handle:hover {

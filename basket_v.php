@@ -309,6 +309,6 @@ include("include/header_bs.php");
 
 <!-- JS -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
-<script src="/js/basket_v.js?v=13"></script>
+<script src="/js/basket_v.js?v=14"></script>
 
 </div>

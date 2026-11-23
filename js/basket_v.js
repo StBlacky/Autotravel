@@ -322,6 +322,7 @@ document.addEventListener("DOMContentLoaded", function () {
             draggable: ".basket-block",
             ghostClass: "sortable-ghost",
             fallbackOnBody: true,
+            forceFallback: true,
             swapThreshold: 0.65,
 
             onEnd: async function () {
@@ -347,6 +348,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 handle: ".drag-handle",
                 draggable: ".basket-point",
                 ghostClass: "sortable-ghost",
+                forceFallback: true,
                 swapThreshold: 0.65,
 
                 onAdd: async function (evt) {

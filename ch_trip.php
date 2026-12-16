@@ -8,7 +8,6 @@
 include_once("include/func.php");
 include_once("include/head00.php");
 include_once("include/f_trip.php");
-$_text_mode  = 1;
 $_short_menu = 1;
 $title = "Проложить маршрут, маршрут по России";
 
@@ -21,6 +20,7 @@ $type = mysafestring($type);
 $view = $_REQUEST["view"];  
 $view = mysafestring($view);
 $view = substr($view,-1);
+$standaloneRoute = $view == "w" || $view == "r";
 
 $id = $_REQUEST["id"];  
 $id = (int) mysafestring($id);
@@ -484,11 +484,13 @@ if ($view == "e") {
 
 }
 
-if (($view == "w") or($view == "r")) {
+if ($standaloneRoute) {
  include("include/head01.php");
 }
 else {
- include("include/header.php");
+ $bootstrap = 1;
+ include("include/header_bs.php");
+ echo "<div class=\"container-fluid\">\n";
 }
 
 echo "<form name=chform>";
@@ -744,10 +746,11 @@ if ($view == "e") {
 
 }
 	
-if ($view != "r") {
-/*  echo "<br><br><br><br><br><p class=travell3>На правах рекламы:  Устранение скрипов и <a href=http://www.admauto.ru/category/4 target=_blank>шумоизоляция автомобиля</a> необходимы для комфорта.</p>";
-*/
-
- include("include/footer.php");
+if ($standaloneRoute) {
+ echo "</body></html>\n";
+}
+else {
+ echo "</div>\n";
+ include("include/footer_bs.php");
 }
 ?>

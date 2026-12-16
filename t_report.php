@@ -2,6 +2,7 @@
 include_once('include/config.php');
 include_once('include/func.php');
 include_once('include/head00.php');
+$bootstrap = 1;
 
 $town = $_REQUEST["town"];
 $town = (int) mysafestring($town);
@@ -13,7 +14,8 @@ $s_name = gettownnamearr($town);
 
 $title = "Отчеты о поездках в " . $s_name[5]; 
 
-include('include/header.php');
+include('include/header_bs.php');
+echo "<div class=\"container-fluid\">\n";
 echo "<h1>$title</h1>\n";
 $sql_r = "select l.key_towns as key_town, l.cook as cook, l.nick as nick, l.month as month, l.year as year, l.group_rep as gr, l.rid as rid, l.spring as spring 
            from l_reports l, t_reports t where 
@@ -44,7 +46,6 @@ do {
 echo "<p class=travell0>Подробную информацию о $s_name[5] можно найти на странице <a class=travell5m href=\"town.php/$town\">$s_name[0]</a>.";
 echo "</p>\n";
 
-?>
-<?php
-include('include/footer.php');
+echo "</div>\n";
+include('include/footer_bs.php');
 ?>

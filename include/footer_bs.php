@@ -91,7 +91,6 @@
   "name" : "По России на авто. За границу на авто.",
   "url" : "https://autotravel.ru",
   "sameAs" : [
-    "https://www.facebook.com/autotravelall",
     "https://vk.com/public142525944"
   ]
 }

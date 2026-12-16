@@ -2,11 +2,13 @@
 include_once('include/config.php');
 include_once('include/func.php');
 include_once('include/head00.php');
+$bootstrap = 1;
 $title = "Самостоятельные путешествия: прокладка маршрутов, каталог рекомендованных маршрутов";
 $metatags="Автомобильные маршруты, маршруты для путешествий, самостоятельные путешествия, прокладка маршрутов";
 $metadesc="Маршруты для самостоятельных путешествий на автомобиле. Описание дороги, расстояние между городами, советы по осмотру достопримечательностей, выбору мест для питания и ночевок.";
-include('include/header.php');
+include('include/header_bs.php');
 ?>
+<div class="container-fluid">
 
 <h1>Маршруты для самостоятельных путешествий на автомобиле</h1>
 <p class=travell0>
@@ -64,6 +66,7 @@ echo "</tr></table>";
 
 echo "<p class=travell5>Это интересно: <a class=travell5m href=/brends.php>Известные туристические маршруты</A> </p>\n";
 
-include('include/footer.php');
+echo "</div>\n";
+include('include/footer_bs.php');
 
 ?>
